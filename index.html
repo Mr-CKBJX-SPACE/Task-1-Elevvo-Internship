@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Sidebar Component</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Font Awesome for beautiful icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- Mobile Overlay Backdrop -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar" id="sidebar">
+        <!-- Logo Section -->
+        <div class="logo-section">
+            <div class="logo">
+                <i class="fa-solid fa-cube"></i>
+            </div>
+            <span class="logo-text">MyApp</span>
+        </div>
+
+        <!-- Navigation Links -->
+        <nav class="nav-container">
+            <ul class="nav-links">
+                <li class="nav-item">
+                    <a href="#dashboard" class="nav-link active">
+                        <i class="fa-solid fa-house nav-icon"></i>
+                        <span class="nav-text">Dashboard</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#analytics" class="nav-link">
+                        <i class="fa-solid fa-chart-line nav-icon"></i>
+                        <span class="nav-text">Analytics</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#projects" class="nav-link">
+                        <i class="fa-solid fa-folder-open nav-icon"></i>
+                        <span class="nav-text">Projects</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#team" class="nav-link">
+                        <i class="fa-solid fa-users nav-icon"></i>
+                        <span class="nav-text">Team</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#settings" class="nav-link">
+                        <i class="fa-solid fa-gear nav-icon"></i>
+                        <span class="nav-text">Settings</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- Toggle Button -->
+        <button class="toggle-btn" id="toggleBtn" aria-label="Toggle Sidebar">
+            <i class="fa-solid fa-angles-left"></i>
+        </button>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-content" id="mainContent">
+        <header class="header">
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <h1>Welcome to My Elevvo Internship Task 1</h1>
+        </header>
+
+                <div class="content">
+            <!-- Hero Section with Introduction -->
+            <section class="hero-section">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h1 class="hero-title">Welcome to Modern Sidebar</h1>
+                        <p class="hero-subtitle">Experience the perfect blend of design and functionality</p>
+                        <p class="intro-paragraph">
+                            This modern sidebar component is crafted with precision to deliver an exceptional user experience 
+                            across all devices. Built with pure HTML, CSS, and JavaScript, it features smooth animations, 
+                            responsive design, and intuitive interactions. Whether you're building a dashboard, admin panel, 
+                            or web application, this sidebar adapts seamlessly to your needs with its collapsible design and 
+                            mobile-first approach.
+                        </p>
+                        <div class="hero-buttons">
+                            <button class="btn btn-primary">Get Started</button>
+                            <button class="btn btn-secondary">Learn More</button>
+                        </div>
+                    </div>
+                    <div class="hero-image">
+                        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800&q=80" 
+                             alt="Modern workspace with laptop showing dashboard" 
+                             class="responsive-photo">
+                        <div class="image-overlay"></div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
